@@ -1,6 +1,6 @@
 {
   "semver": ["7.8.6", "GitHub Inc.", true, true, false],
-  "minimatch": ["11.0.18", "Isaac Z. Schlueter <i@izs.me>", true, true, true],
+  "minimatch": ["11.0.19", "Isaac Z. Schlueter <i@izs.me>", true, true, true],
   "debug": ["4.4.3", "Josh Junon", false, false, false],
   "ansi-styles": [
     "7.0.0",
@@ -40,7 +40,7 @@
     false,
     false
   ],
-  "lru-cache": ["11.6.2", "Isaac Z. Schlueter <i@izs.me>", true, true, true],
+  "lru-cache": ["11.6.3", "Isaac Z. Schlueter <i@izs.me>", true, true, true],
   "string-width": [
     "9.0.0",
     "Sindre Sorhus <sindresorhus@gmail.com>",
@@ -58,7 +58,7 @@
   "tslib": ["2.9.1", "Microsoft Corp.", false, false, false],
   "picomatch": ["4.0.7", "Jon Schlinkert", false, false, false],
   "emoji-regex": ["11.0.0", "Mathias Bynens", true, true, false],
-  "glob": ["15.0.8", "Isaac Z. Schlueter <i@izs.me>", true, true, true],
+  "glob": ["15.0.9", "Isaac Z. Schlueter <i@izs.me>", true, true, true],
   "type-fest": [
     "6.0.3",
     "Sindre Sorhus <sindresorhus@gmail.com>",
@@ -159,11 +159,11 @@
     false
   ],
   "js-yaml": [
-    "5.6.0",
+    "5.6.1",
     "Vladimir Zapparov <dervus.grim@gmail.com>",
-    false,
-    false,
-    false
+    true,
+    true,
+    true
   ],
   "entities": ["9.0.0", "Felix Boehm <me@feedic.com>", true, true, false],
   "globals": [
@@ -1217,7 +1217,7 @@
   "@typescript-eslint/tsconfig-utils": ["8.76.0", null, true, true, false],
   "@isaacs/cliui": ["9.0.0", null, false, false, false],
   "@rollup/rollup-linux-x64-gnu": [
-    "5.0.2",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -1630,7 +1630,7 @@
     false,
     false
   ],
-  "tinyexec": ["1.5.1", "James Garbutt", true, true, true],
+  "tinyexec": ["1.6.0", "James Garbutt", true, true, true],
   "scheduler": ["0.28.0", null, true, true, false],
   "p-try": [
     "3.0.0",
@@ -2878,7 +2878,7 @@
     false,
     false
   ],
-  "webpack-sources": ["3.8.0", "Tobias Koppers @sokra", true, true, false],
+  "webpack-sources": ["3.8.1", "Tobias Koppers @sokra", true, true, false],
   "@smithy/util-middleware": [
     "4.5.2",
     "AWS SDK for JavaScript Team",
@@ -3142,7 +3142,7 @@
     false,
     false
   ],
-  "rollup": ["5.0.3", "Rich Harris", true, true, false],
+  "rollup": ["5.0.4", "Rich Harris", true, true, false],
   "@radix-ui/number": ["1.1.6", null, true, true, false],
   "@smithy/core": ["3.43.3", "AWS Smithy Team", true, true, false],
   "@types/qs": ["6.15.1", null, false, false, false],
@@ -3622,7 +3622,7 @@
   ],
   "color-string": ["2.1.4", "Josh Junon", false, false, false],
   "@hookform/resolvers": [
-    "7.0.22",
+    "7.0.24",
     "bluebill1049 <bluebill1049@hotmail.com>",
     false,
     false,
@@ -6249,7 +6249,7 @@
     false,
     false
   ],
-  "@asamuzakjp/css-color": ["7.2.0", "asamuzaK", false, false, false],
+  "@asamuzakjp/css-color": ["8.1.0", "asamuzaK", false, false, false],
   "@hapi/hoek": ["11.0.8", null, false, false, false],
   "next-themes": ["0.4.6", null, false, false, false],
   "environment": [
@@ -6340,10 +6340,10 @@
     false
   ],
   "is-bun-module": [
-    "2.0.0",
+    "3.0.0",
     "SunsetTechuila <techuila.sunset@gmail.com>",
     true,
-    false,
+    true,
     false
   ],
   "hermes-estree": ["0.37.0", null, false, false, false],
@@ -6364,7 +6364,7 @@
   "hermes-parser": ["0.37.0", null, false, false, false],
   "zip-stream": ["7.0.5", "Chris Talkington", true, true, false],
   "react-redux": [
-    "9.3.1",
+    "9.3.2",
     "Dan Abramov <dan.abramov@me.com>",
     true,
     true,
@@ -7029,7 +7029,7 @@
     false,
     false
   ],
-  "sass": ["2.1.0", "Natalie Weizenbaum <nweiz@google.com>", true, true, false],
+  "sass": ["2.2.0", "Natalie Weizenbaum <nweiz@google.com>", true, true, false],
   "acorn-import-phases": ["1.0.4", "Nicolò Ribaudo", false, false, false],
   "@smithy/hash-stream-node": [
     "4.5.2",
@@ -7072,7 +7072,7 @@
   ],
   "are-we-there-yet": ["4.0.2", "GitHub Inc.", true, false, false],
   "react-fast-compare": ["3.2.4", "Chris Bolin", true, true, false],
-  "openai": ["7.79.0", "OpenAI <support@openai.com>", true, true, false],
+  "openai": ["7.80.0", "OpenAI <support@openai.com>", true, true, false],
   "ts-jest": [
     "29.4.15",
     "Kulshekhar Kabra <kulshekhar@users.noreply.github.com>",
@@ -7102,7 +7102,7 @@
     true,
     false
   ],
-  "markdown-it": ["15.1.0", null, false, false, false],
+  "markdown-it": ["15.1.1", null, true, true, true],
   "@opentelemetry/instrumentation-pg": [
     "0.80.0",
     "OpenTelemetry Authors",
@@ -7837,7 +7837,7 @@
   "@emotion/babel-plugin": ["11.13.5", "Kye Hohenberger", false, false, false],
   "@types/http-proxy": ["1.17.17", null, false, false, false],
   "@supabase/supabase-js": ["2.120.1", "Supabase", true, true, false],
-  "@mswjs/interceptors": ["0.45.15", "Artem Zakharchenko", true, true, false],
+  "@mswjs/interceptors": ["0.45.16", "Artem Zakharchenko", true, true, false],
   "unenv": ["1.10.0", null, false, false, false],
   "d3-transition": ["3.0.2", "Mike Bostock", true, true, false],
   "kuler": ["2.0.0", "Arnout Kazemier", false, false, false],
@@ -8234,7 +8234,7 @@
     false
   ],
   "filesize": [
-    "11.0.37",
+    "11.0.38",
     "Jason Mulligan <jason.mulligan@avoidwork.com>",
     false,
     false,
@@ -8584,7 +8584,7 @@
     false
   ],
   "@aws-sdk/client-sts": [
-    "3.1193.0",
+    "3.1194.0",
     "AWS SDK for JavaScript Team",
     false,
     false,
@@ -8606,7 +8606,7 @@
     false
   ],
   "devtools-protocol": [
-    "0.0.1777173",
+    "0.0.1778351",
     "The Chromium Authors",
     true,
     true,
@@ -8907,7 +8907,7 @@
     false,
     false
   ],
-  "nodemailer": ["10.6.7", "Andris Reinman", true, true, false],
+  "nodemailer": ["10.6.8", "Andris Reinman", true, true, false],
   "react-docgen": [
     "8.0.5",
     "Felix Kling (http://github.com/fkling)",
@@ -9062,7 +9062,7 @@
     false
   ],
   "intl-messageformat": [
-    "12.2.2",
+    "13.0.0",
     "Eric Ferraiuolo <eferraiuolo@gmail.com>",
     true,
     true,
@@ -9092,7 +9092,7 @@
     false,
     false
   ],
-  "tldts": ["7.6.9", "Rémi Berson", true, true, false],
+  "tldts": ["7.6.10", "Rémi Berson", true, true, false],
   "@types/statuses": ["2.0.6", null, false, false, false],
   "request": [
     "2.88.2",
@@ -9144,7 +9144,7 @@
   "@jest/snapshot-utils": ["30.5.1", null, false, false, false],
   "@tanstack/router-utils": ["1.163.0", "Tanner Linsley", true, true, false],
   "conventional-commits-parser": [
-    "7.1.5",
+    "7.1.6",
     "Steve Mao <maochenyan@gmail.com>",
     true,
     true,
@@ -9243,7 +9243,7 @@
   ],
   "ramda": ["0.32.0", "Scott Sauyet <scott@sauyet.com>", false, false, false],
   "chromium-bidi": [
-    "162.0.8225-0",
+    "162.0.8227-0",
     "The Chromium Authors",
     false,
     false,
@@ -9485,7 +9485,7 @@
     false
   ],
   "seroval-plugins": ["1.9.1", "Alexis Munsayac", true, true, false],
-  "conventional-changelog-angular": ["9.4.1", "Steve Mao", true, true, false],
+  "conventional-changelog-angular": ["9.4.2", "Steve Mao", true, true, false],
   "find-root": ["1.1.0", "jsdnxx", false, false, false],
   "@types/minimist": ["1.2.5", null, false, false, false],
   "har-schema": [
@@ -9752,7 +9752,7 @@
   "object.pick": ["1.3.0", "Jon Schlinkert", false, false, false],
   "d3-dsv": ["3.0.2", "Mike Bostock", true, true, false],
   "@types/d3-scale-chromatic": ["3.1.0", null, false, false, false],
-  "js-base64": ["3.9.10", "Dan Kogai", false, false, false],
+  "js-base64": ["3.9.11", "Dan Kogai", false, false, false],
   "@sideway/formula": ["3.0.1", null, false, false, false],
   "xml-js": [
     "1.6.11",
@@ -9977,7 +9977,7 @@
     true,
     true
   ],
-  "pkce-challenge": ["6.0.1", "crouchcd", true, true, false],
+  "pkce-challenge": ["6.0.2", "crouchcd", true, true, false],
   "is-path-cwd": [
     "4.0.1",
     "Sindre Sorhus <sindresorhus@gmail.com>",
@@ -10696,7 +10696,7 @@
   "browserify-rsa": ["4.1.1", null, false, false, false],
   "@vue/runtime-core": ["3.5.48", "Evan You", true, true, false],
   "deepmerge-ts": [
-    "8.0.2",
+    "8.0.3",
     "Rebecca Stevens <rebecca.stevens@outlook.co.nz>",
     true,
     true,
@@ -10883,7 +10883,7 @@
     false
   ],
   "nanomatch": ["1.2.13", "Jon Schlinkert", false, false, false],
-  "@lovable.dev/vite-tanstack-config": ["2.32.0", null, false, true, false],
+  "@lovable.dev/vite-tanstack-config": ["2.32.1", null, false, true, false],
   "metro-config": ["0.88.2", null, true, true, false],
   "p-defer": [
     "4.0.1",
@@ -10919,7 +10919,7 @@
   "regex": ["6.1.0", "Steven Levithan", false, false, false],
   "@tiptap/extension-bubble-menu": ["3.35.3", null, true, true, false],
   "conventional-changelog-conventionalcommits": [
-    "10.4.1",
+    "10.4.2",
     "Ben Coe",
     true,
     true,
@@ -11159,7 +11159,7 @@
   "sinon": ["22.1.0", "Christian Johansen", false, false, false],
   "less": ["4.9.1", "Alexis Sellier <self@cloudhead.net>", true, true, false],
   "react-i18next": [
-    "18.0.3",
+    "18.0.4",
     "Jan Mühlemann <jan.muehlemann@gmail.com>",
     false,
     false,
@@ -11377,7 +11377,7 @@
   ],
   "@tokenizer/token": ["1.0.0", "Borewit", true, true, true],
   "adjust-sourcemap-loader": ["5.0.0", "bholloway", false, false, false],
-  "msw": ["3.0.11", "Artem Zakharchenko", true, true, false],
+  "msw": ["3.0.12", "Artem Zakharchenko", true, true, false],
   "stylelint": ["18.2.0", "stylelint", true, true, true],
   "isomorphic-fetch": [
     "3.0.0",
@@ -11690,7 +11690,7 @@
     false,
     false
   ],
-  "@tiptap/extension-underline": ["3.35.2", null, true, true, false],
+  "@tiptap/extension-underline": ["3.35.3", null, true, true, false],
   "@iconify/types": ["2.0.0", "Vjacheslav Trushkin", false, false, false],
   "@graphql-tools/graphql-tag-pluck": ["9.0.11", null, true, true, false],
   "svg-tags": ["1.0.0", "Athan Reines <kgryte@gmail.com>", false, false, false],
@@ -12189,7 +12189,7 @@
     false
   ],
   "@aws-sdk/client-sqs": [
-    "3.1193.0",
+    "3.1194.0",
     "AWS SDK for JavaScript Team",
     false,
     false,
@@ -12857,7 +12857,7 @@
   "cssdb": ["8.12.1", null, false, false, false],
   "@esbuild/netbsd-arm64": ["0.28.2", null, true, true, false],
   "@rollup/rollup-linux-arm64-gnu": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -13226,7 +13226,7 @@
     false,
     false
   ],
-  "flow-parser": ["0.347.0", "Flow Team <flow@fb.com>", true, true, false],
+  "flow-parser": ["0.348.0", "Flow Team <flow@fb.com>", true, true, false],
   "@sigstore/protobuf-specs": [
     "0.5.2",
     "bdehamer@github.com",
@@ -13246,7 +13246,7 @@
     false
   ],
   "package-hash": ["4.0.1", "Mark Wubben", false, false, true],
-  "openapi-types": ["13.0.1", "Joseph Spencer", false, false, false],
+  "openapi-types": ["13.1.1", "Joseph Spencer", false, false, false],
   "workbox-sw": [
     "7.4.1",
     "Google's Web DevRel Team and Google's Aurora Team",
@@ -13327,7 +13327,7 @@
     false
   ],
   "systeminformation": [
-    "6.0.4",
+    "6.0.5",
     "Sebastian Hildebrandt <hildebrandt@plus-innovations.com>",
     false,
     false,
@@ -13434,7 +13434,7 @@
     false,
     false
   ],
-  "bun-types": ["1.4.5", null, false, true, false],
+  "bun-types": ["1.5.0", null, false, true, false],
   "@google-cloud/firestore": ["9.4.1", "Google Inc.", false, false, false],
   "fast-json-patch": [
     "3.2.0",
@@ -13514,7 +13514,7 @@
     false
   ],
   "formatly": [
-    "0.13.0",
+    "0.14.0",
     "Josh Goldberg ✨ <npm@joshuakgoldberg.com>",
     true,
     true,
@@ -13605,7 +13605,7 @@
   "http-assert": ["1.5.0", null, false, false, false],
   "@scure/base": ["2.5.1", "Paul Miller", true, true, true],
   "@rollup/rollup-linux-arm64-musl": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -13687,7 +13687,7 @@
   "radix-ui": ["1.9.1", null, true, true, false],
   "jsc-safe-url": ["0.2.4", "Rob Hogan <npm@rhogan.net>", false, false, false],
   "lunr": ["2.3.9", "Oliver Nightingale", false, false, false],
-  "koa-compose": ["4.1.0", null, false, false, false],
+  "koa-compose": ["4.3.1", null, true, true, false],
   "@whatwg-node/promise-helpers": [
     "2.0.2",
     "Arda TANRIKULU <ardatanrikulu@gmail.com>",
@@ -13955,7 +13955,7 @@
   ],
   "@storybook/builder-vite": ["11.0.7", "Eirik Sletteberg", true, true, false],
   "@rollup/rollup-win32-x64-msvc": [
-    "5.0.2",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -14651,7 +14651,7 @@
     true,
     false
   ],
-  "@cucumber/gherkin": ["43.1.1", "Aslak Hellesøy", true, true, false],
+  "@cucumber/gherkin": ["43.1.2", "Aslak Hellesøy", true, true, false],
   "emojilib": ["4.0.3", "Mu-An Chiou <me@muanchiou.com>", false, false, false],
   "@nestjs/cli": ["12.0.15", null, false, false, false],
   "estree-util-attach-comments": [
@@ -14831,7 +14831,7 @@
     false
   ],
   "cron": [
-    "5.0.0",
+    "5.0.1",
     "Brandon der Blätter <https://intcreator.com/>",
     true,
     true,
@@ -14952,7 +14952,7 @@
     false
   ],
   "@types/inquirer": ["10.0.0", null, false, false, false],
-  "bullmq": ["6.7.16", "Taskforce.sh Inc.", true, true, false],
+  "bullmq": ["6.9.0", "Taskforce.sh Inc.", true, true, false],
   "@aws-sdk/middleware-signing": [
     "3.973.17",
     "AWS SDK for JavaScript Team",
@@ -15554,7 +15554,7 @@
     false
   ],
   "leaflet": ["1.9.4", null, false, false, false],
-  "sass-embedded": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded": ["2.2.0", "Google Inc.", true, true, false],
   "parse-conflict-json": ["6.0.0", "GitHub Inc.", true, true, false],
   "@types/webxr": ["0.5.24", null, false, false, false],
   "safe-json-stringify": ["1.2.0", "Debitoor", false, false, false],
@@ -15682,7 +15682,7 @@
     false
   ],
   "@rollup/rollup-darwin-x64": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -16178,7 +16178,7 @@
   ],
   "@expo/xcpretty": ["4.4.7", "Expo", false, false, false],
   "@rollup/rollup-win32-x64-gnu": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -16365,7 +16365,7 @@
     false
   ],
   "@rollup/rollup-win32-arm64-msvc": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -16962,7 +16962,7 @@
     false
   ],
   "@rollup/rollup-android-arm64": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17002,7 +17002,7 @@
     false
   ],
   "@rollup/rollup-freebsd-x64": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17077,7 +17077,7 @@
   ],
   "ethereum-cryptography": ["3.2.0", null, true, false, false],
   "@rollup/rollup-linux-arm-gnueabihf": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17102,7 +17102,7 @@
   ],
   "oas-linter": ["3.2.2", "Mike Ralphson", false, false, false],
   "@rollup/rollup-android-arm-eabi": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17115,7 +17115,7 @@
     true,
     false
   ],
-  "sass-embedded-linux-x64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-linux-x64": ["2.2.0", "Google Inc.", true, true, false],
   "pony-cause": [
     "2.1.11",
     "Pelle Wessman <pelle@kodfabrik.se>",
@@ -17186,7 +17186,7 @@
   "sane": ["5.0.1", "amasad", false, false, false],
   "formik": ["2.4.9", "Jared Palmer <jared@palmer.net>", false, false, false],
   "@rollup/rollup-linux-arm-musleabihf": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17198,7 +17198,7 @@
   "@types/bcryptjs": ["3.0.0", null, false, false, false],
   "@types/readdir-glob": ["1.1.5", null, false, false, false],
   "@rollup/rollup-linux-s390x-gnu": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17329,7 +17329,7 @@
   "@types/css-font-loading-module": ["0.0.14", null, false, false, false],
   "fuzzy": ["0.1.3", "Matt York <york.matt@gmail.com>", false, false, false],
   "@rollup/rollup-win32-ia32-msvc": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17351,7 +17351,7 @@
   ],
   "@types/http-assert": ["1.5.6", null, false, false, false],
   "eslint-plugin-import-x": [
-    "4.20.3",
+    "4.20.4",
     "JounQin <admin@1stg.me> (https://www.1stG.me)",
     true,
     true,
@@ -17563,7 +17563,7 @@
     false
   ],
   "@rollup/rollup-linux-riscv64-gnu": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -17578,7 +17578,7 @@
     false
   ],
   "@zip.js/zip.js": ["2.27.0", "Gildas Lormeau", true, true, false],
-  "knip": ["6.56.2", "Lars Kappert <lars@webpro.nl>", false, false, true],
+  "knip": ["6.57.0", "Lars Kappert <lars@webpro.nl>", false, false, true],
   "@datadog/native-appsec": [
     "12.0.2",
     "Datadog Inc. <info@datadoghq.com>",
@@ -17968,7 +17968,7 @@
     false
   ],
   "@rollup/rollup-freebsd-arm64": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -18128,7 +18128,7 @@
     true,
     false
   ],
-  "cache-manager": ["7.2.11", null, true, true, true],
+  "cache-manager": ["7.2.12", null, true, true, true],
   "@storybook/core-server": ["8.6.14", null, false, false, false],
   "@tiptap/suggestion": ["3.35.3", null, true, true, false],
   "@edge-runtime/primitives": ["6.0.0", null, false, false, false],
@@ -18430,7 +18430,7 @@
     true,
     false
   ],
-  "@vercel/build-utils": ["15.15.0", null, false, true, false],
+  "@vercel/build-utils": ["15.15.1", null, false, true, false],
   "d3-scale-chromatic": ["3.1.1", "Mike Bostock", true, true, false],
   "@simple-git/args-pathspec": ["1.0.4", null, true, true, false],
   "@lezer/css": [
@@ -18632,14 +18632,14 @@
   ],
   "@edge-runtime/vm": ["5.0.0", null, false, false, false],
   "@rollup/rollup-linux-riscv64-musl": [
-    "5.0.3",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
     false
   ],
   "swiper": ["14.5.0", "Vladimir Kharlampidi", false, false, false],
-  "sass-embedded-linux-musl-x64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-linux-musl-x64": ["2.2.0", "Google Inc.", true, true, false],
   "postcss-normalize": [
     "13.0.1",
     "Jonathan Neal <jonathantneal@hotmail.com>",
@@ -18882,7 +18882,7 @@
   ],
   "human-id": ["4.2.2", "RienNeVaPlus <?@rienneva.plus>", false, false, false],
   "@formatjs/intl": [
-    "6.2.2",
+    "6.2.3",
     "Long Ho <holevietlong@gmail.com>",
     true,
     true,
@@ -18927,7 +18927,7 @@
     false
   ],
   "@nestjs/schedule": ["12.0.4", "Kamil Mysliwiec", false, false, false],
-  "react-chartjs-2": ["6.0.1", "Jeremy Ayerst", true, true, false],
+  "react-chartjs-2": ["6.0.2", "Jeremy Ayerst", true, true, false],
   "@fastify/ajv-compiler": [
     "5.0.0",
     "Manuel Spigolon <behemoth89@gmail.com>",
@@ -18984,7 +18984,7 @@
     false,
     false
   ],
-  "@vercel/node": ["42.0.0", null, false, true, false],
+  "@vercel/node": ["42.0.1", null, false, true, false],
   "@jimp/plugin-circle": [
     "2.3.1",
     "Andrew Lisowski <lisowski54@gmail.com>",
@@ -19129,7 +19129,7 @@
     false
   ],
   "@conventional-changelog/git-client": [
-    "3.2.0",
+    "3.2.1",
     "Dan Onoshko <danon0404@gmail.com>",
     true,
     true,
@@ -19160,7 +19160,7 @@
   "hls.js": ["1.7.5", null, true, true, false],
   "eyes": ["0.1.8", "Alexis Sellier <self@cloudhead.net>", false, false, false],
   "@react-aria/form": ["3.2.1", null, false, false, false],
-  "ethers": ["6.17.0", "Richard Moore <me@ricmoo.com>", false, false, false],
+  "ethers": ["6.18.0", "Richard Moore <me@ricmoo.com>", false, false, false],
   "better-auth": ["1.7.31", null, true, true, false],
   "nanoclone": [
     "1.0.2",
@@ -19230,7 +19230,7 @@
     false,
     false
   ],
-  "react-intl": ["12.2.4", "Eric Ferraiuolo <edf@ericf.me>", true, true, false],
+  "react-intl": ["13.0.0", "Eric Ferraiuolo <edf@ericf.me>", true, true, false],
   "draco3d": ["1.5.9", "Google Draco Team", false, false, false],
   "@walletconnect/sign-client": [
     "2.26.2",
@@ -19344,7 +19344,7 @@
   ],
   "@vercel/functions": ["4.0.5", null, false, true, false],
   "jsbi": ["4.3.2", null, false, false, false],
-  "mailparser": ["3.15.5", "Andris Reinman", true, true, false],
+  "mailparser": ["3.15.6", "Andris Reinman", true, true, false],
   "@expo/config": ["58.0.13", null, true, true, false],
   "fs-exists-sync": ["0.1.0", "Jon Schlinkert", false, false, false],
   "@unrs/resolver-binding-darwin-x64": ["1.13.0", null, true, true, false],
@@ -19594,7 +19594,7 @@
     false,
     false
   ],
-  "react-virtuoso": ["4.18.26", "Petyo Ivanov", true, true, false],
+  "react-virtuoso": ["4.18.27", "Petyo Ivanov", true, true, false],
   "dir-compare": ["5.0.0", "Liviu Grigorescu", false, false, false],
   "hoek": ["6.1.3", null, false, false, false],
   "kareem": ["3.4.1", "Valeri Karpov <val@karpov.io>", false, false, false],
@@ -19871,7 +19871,7 @@
   "redis-commands": ["1.7.0", "luin <i@zihua.li>", false, false, false],
   "@react-email/heading": ["0.0.16", null, false, false, false],
   "@rollup/rollup-linux-ppc64-gnu": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -20264,7 +20264,7 @@
     false
   ],
   "@rollup/rollup-openharmony-arm64": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -20642,7 +20642,7 @@
     false,
     false
   ],
-  "@vercel/python": ["43.0.0", null, false, true, false],
+  "@vercel/python": ["43.0.1", null, false, true, false],
   "vue-template-compiler": ["2.7.16", "Evan You", false, false, false],
   "@supabase/ssr": ["0.12.7", "Supabase, Inc.", true, true, false],
   "@react-leaflet/core": [
@@ -20777,7 +20777,7 @@
   "@types/zen-observable": ["0.8.7", null, false, false, false],
   "@mrmlnc/readdir-enhanced": ["2.2.1", "James Messinger", false, false, false],
   "expo-json-utils": ["58.0.1", "650 Industries, Inc.", true, true, false],
-  "@vercel/static-build": ["39.0.0", null, false, true, false],
+  "@vercel/static-build": ["39.0.1", null, false, true, false],
   "yauzl-promise": ["4.0.0", "Overlook Motel", false, false, false],
   "@unrs/resolver-binding-freebsd-x64": ["1.13.0", null, true, true, false],
   "lightningcss-freebsd-x64": ["1.33.0", null, false, false, false],
@@ -20848,7 +20848,7 @@
   ],
   "@react-aria/switch": ["3.8.1", null, false, false, false],
   "@next/bundle-analyzer": ["16.5.3", null, true, true, false],
-  "tldts-icann": ["7.6.9", "Rémi Berson", true, true, false],
+  "tldts-icann": ["7.6.10", "Rémi Berson", true, true, false],
   "three-stdlib": ["2.36.1", "Paul Henschel", false, false, false],
   "vinyl-sourcemap": [
     "2.0.0",
@@ -20859,7 +20859,7 @@
   ],
   "xhr": ["2.6.0", "Raynos <raynos2@gmail.com>", false, false, false],
   "@rollup/rollup-linux-loong64-gnu": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -21046,7 +21046,7 @@
   "re-resizable": ["6.11.3", "bokuweb", false, false, false],
   "@globalart/nestjs-grpc": ["4.3.0", "GlobalArt, Inc", false, false, false],
   "@types/sarif": ["2.1.7", null, false, false, false],
-  "@vercel/gatsby-plugin-vercel-builder": ["2.2.102", null, false, true, false],
+  "@vercel/gatsby-plugin-vercel-builder": ["2.2.103", null, false, true, false],
   "serve-favicon": [
     "2.5.1",
     "Douglas Christopher Wilson <doug@somethingdoug.com>",
@@ -21346,7 +21346,7 @@
     false
   ],
   "math-random": ["2.0.1", "Michael Rhodes", false, false, false],
-  "@vercel/redwood": ["39.0.0", null, false, true, false],
+  "@vercel/redwood": ["39.0.1", null, false, true, false],
   "@types/passport-jwt": ["4.0.2", null, false, false, false],
   "@unrs/resolver-binding-linux-s390x-gnu": ["1.13.0", null, true, true, false],
   "packet-reader": ["1.0.0", "Brian M. Carlson", false, false, false],
@@ -21375,7 +21375,7 @@
   "rc-cascader": ["3.34.0", "afc163@gmail.com", false, false, false],
   "init-package-json": ["9.0.1", "GitHub Inc.", true, true, false],
   "eslint-plugin-jsdoc": [
-    "65.8.7",
+    "65.8.8",
     "Gajus Kuizinas <gajus@gajus.com>",
     true,
     true,
@@ -21715,7 +21715,7 @@
   "capture-stack-trace": ["2.1.0", null, false, false, false],
   "@react-aria/textfield": ["3.19.1", null, false, false, false],
   "@vercel/ruby": [
-    "39.0.0",
+    "39.0.1",
     "Nathan Cahill <nathan@nathancahill.com>",
     false,
     true,
@@ -22156,7 +22156,7 @@
   ],
   "@types/es-aggregate-error": ["1.0.6", null, false, false, false],
   "@rollup/rollup-linux-ppc64-musl": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -22354,7 +22354,7 @@
     false,
     false
   ],
-  "tsdown": ["0.23.10", "Kevin Deng <sxzz@sxzz.moe>", true, true, true],
+  "tsdown": ["0.23.11", "Kevin Deng <sxzz@sxzz.moe>", true, true, true],
   "@types/jsesc": ["3.0.3", null, false, false, false],
   "@types/picomatch": ["4.0.3", null, false, false, false],
   "await-to-js": [
@@ -22661,7 +22661,7 @@
   "@react-email/column": ["0.0.14", null, false, false, false],
   "spawnd": ["11.0.0", null, false, false, false],
   "@rollup/rollup-linux-loong64-musl": [
-    "5.0.4",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -22931,7 +22931,7 @@
   "delegate": ["3.2.0", null, false, false, false],
   "@storybook/manager": ["8.6.14", null, false, false, false],
   "@better-auth/prisma-adapter": ["1.7.31", null, true, true, false],
-  "@sentry/profiling-node": ["11.27.0", "Sentry", false, false, false],
+  "@sentry/profiling-node": ["11.28.0", "Sentry", false, false, false],
   "is-mobile": [
     "5.0.0",
     "Julian Gruber <julian@juliangruber.com>",
@@ -23073,7 +23073,7 @@
     false,
     false
   ],
-  "@vercel/express": ["37.0.0", null, false, true, false],
+  "@vercel/express": ["37.0.1", null, false, true, false],
   "applicationinsights": [
     "3.17.1",
     "Microsoft Application Insights Team",
@@ -23082,7 +23082,7 @@
     false
   ],
   "@rollup/rollup-openbsd-x64": [
-    "5.0.3",
+    "5.1.0",
     "Lukas Taegert-Atkinson",
     true,
     true,
@@ -23094,7 +23094,7 @@
   "faker": ["6.6.6", null, false, false, false],
   "@types/object-hash": ["3.0.6", null, false, false, false],
   "seed-random": ["2.2.0", "ForbesLindesay", false, false, false],
-  "@vercel/hono": ["37.0.0", null, false, true, false],
+  "@vercel/hono": ["37.0.1", null, false, true, false],
   "@pnpm/dependency-path": ["1001.1.10", null, false, false, false],
   "request-light": ["0.8.0", "Microsoft Corporation", false, false, false],
   "pad-right": ["0.2.2", "Jon Schlinkert", false, false, false],
@@ -23260,7 +23260,7 @@
   "@turf/line-intersect": ["7.5.1", "Turf Authors", true, true, false],
   "@lexical/hashtag": ["0.54.0", null, true, true, false],
   "@types/mapbox-gl": ["3.5.0", null, false, false, false],
-  "@koa/router": ["15.7.2", "Koa.js", true, true, false],
+  "@koa/router": ["16.0.0", "Koa.js", true, true, false],
   "lodash.curry": [
     "4.1.1",
     "John-David Dalton <john.david.dalton@gmail.com>",
@@ -23329,7 +23329,7 @@
   "expo-image-loader": ["58.0.3", "650 Industries, Inc.", true, true, false],
   "@samverschueren/stream-to-observable": ["0.3.1", null, false, false, false],
   "@react-aria/slider": ["3.9.1", null, false, false, false],
-  "@sveltejs/kit": ["3.5.2", null, true, true, false],
+  "@sveltejs/kit": ["3.5.3", null, true, true, false],
   "oblivious-set": ["2.0.0", "pubkey", false, false, false],
   "inversify": ["8.3.1", "Remo H. Jansen", true, true, false],
   "@img/sharp-win32-arm64": [
@@ -23386,7 +23386,7 @@
     false
   ],
   "base16": ["1.0.0", "Dan Abramov <dan.abramov@me.com>", false, false, false],
-  "lighthouse": ["13.9.0", "Google LLC", true, true, false],
+  "lighthouse": ["13.9.1", "Google LLC", true, true, false],
   "@ethersproject/abstract-provider": [
     "5.8.0",
     "Richard Moore <me@ricmoo.com>",
@@ -23533,7 +23533,7 @@
     true,
     false
   ],
-  "@vercel/elysia": ["37.0.0", null, false, true, false],
+  "@vercel/elysia": ["37.0.1", null, false, true, false],
   "@ant-design/react-slick": ["2.0.0", "Kiran Abburi", false, false, false],
   "@react-email/font": ["0.0.10", null, false, false, false],
   "@aws-sdk/fetch-http-handler": [
@@ -23659,7 +23659,7 @@
   ],
   "@nuxt/devtools-kit": ["4.3.0", null, true, true, false],
   "rrweb-snapshot": [
-    "2.4.0",
+    "2.4.1",
     "rrweb Core Team <maintainers@rrweb.com>",
     true,
     true,
@@ -23741,7 +23741,7 @@
     false,
     false
   ],
-  "@vercel/backends": ["37.0.0", null, false, true, false],
+  "@vercel/backends": ["37.0.1", null, false, true, false],
   "@amplitude/analytics-browser": [
     "2.55.1",
     "Amplitude Inc",
@@ -23828,7 +23828,7 @@
     false,
     false
   ],
-  "@vercel/next": ["41.0.0", null, false, true, false],
+  "@vercel/next": ["41.0.1", null, false, true, false],
   "@ethersproject/constants": [
     "5.8.0",
     "Richard Moore <me@ricmoo.com>",
@@ -24088,7 +24088,7 @@
     false,
     false
   ],
-  "lovable-tagger": ["1.3.7", "Emil Fagerholm", false, true, false],
+  "lovable-tagger": ["1.3.9", "Emil Fagerholm", false, true, false],
   "@fullcalendar/daygrid": [
     "6.1.22",
     "Adam Shaw <arshaw@arshaw.com>",
@@ -24162,7 +24162,7 @@
     false,
     false
   ],
-  "@vercel/cervel": ["0.1.110", null, false, true, false],
+  "@vercel/cervel": ["0.1.111", null, false, true, false],
   "abstract-leveldown": ["7.2.0", null, false, false, false],
   "@poppinss/dumper": [
     "0.7.0",
@@ -24232,9 +24232,9 @@
     true
   ],
   "@tailwindcss/oxide-darwin-x64": ["4.3.5", null, true, true, false],
-  "@vercel/fastify": ["37.0.0", null, false, true, false],
+  "@vercel/fastify": ["37.0.1", null, false, true, false],
   "@ethereumjs/tx": ["10.2.0", "mjbecze <mb@ethdev.com>", false, false, false],
-  "@vercel/h3": ["37.0.0", null, false, true, false],
+  "@vercel/h3": ["37.0.1", null, false, true, false],
   "@turf/nearest-point-on-line": ["7.5.1", "Turf Authors", true, true, false],
   "micromark-extension-math": [
     "3.1.0",
@@ -24565,7 +24565,7 @@
   ],
   "@elastic/elasticsearch": ["9.6.1", null, true, true, false],
   "@types/vscode": ["1.146.0", null, false, false, false],
-  "rtlcss": ["4.4.0", "Mohammad Younes", false, false, false],
+  "rtlcss": ["4.5.0", "Mohammad Younes", false, false, false],
   "@google-cloud/pubsub": ["6.5.2", "Google Inc.", false, false, false],
   "@oclif/plugin-autocomplete": ["4.0.6", "Salesforce", true, true, false],
   "@aws-sdk/middleware-stack": [
@@ -24882,7 +24882,7 @@
     false,
     false
   ],
-  "@vercel/rust": ["38.0.0", null, false, true, false],
+  "@vercel/rust": ["38.0.1", null, false, true, false],
   "@react-native-community/cli-platform-ios": [
     "21.1.2",
     null,
@@ -24952,7 +24952,7 @@
     false,
     false
   ],
-  "@vercel/koa": ["37.0.0", null, false, true, false],
+  "@vercel/koa": ["37.0.1", null, false, true, false],
   "cssnano-util-get-arguments": [
     "4.0.0",
     "Ben Briggs <beneb.info@gmail.com>",
@@ -24982,7 +24982,7 @@
     false,
     false
   ],
-  "@vercel/nestjs": ["37.0.0", null, false, true, false],
+  "@vercel/nestjs": ["37.0.1", null, false, true, false],
   "firebase-tools": ["16.0.1", "Firebase", false, false, false],
   "@types/leaflet": ["1.9.23", null, false, false, false],
   "case": ["1.6.3", "Nathan Bubna <nathan@esha.com>", false, false, false],
@@ -25701,7 +25701,7 @@
     false,
     false
   ],
-  "svelte": ["5.61.1", null, true, true, false],
+  "svelte": ["5.62.0", null, true, true, false],
   "ps-list": [
     "9.0.0",
     "Sindre Sorhus <sindresorhus@gmail.com>",
@@ -25921,7 +25921,7 @@
   "mixpanel-browser": ["2.87.0", "", false, false, false],
   "@jimp/plugin-gaussian": ["0.22.12", "", false, false, false],
   "rolldown-plugin-dts": [
-    "0.31.2",
+    "0.31.3",
     "Kevin Deng <sxzz@sxzz.moe>",
     true,
     true,
@@ -26117,7 +26117,7 @@
     false
   ],
   "rrweb": [
-    "2.4.0",
+    "2.4.1",
     "rrweb Core Team <maintainers@rrweb.com>",
     true,
     true,
@@ -26152,7 +26152,7 @@
   "scrypt-js": ["3.0.1", "Richard Moore <me@ricmoo.com>", false, false, false],
   "@tailwindcss/oxide-wasm32-wasi": ["4.3.5", null, true, true, false],
   "source-map-explorer": ["2.5.3", "Dan Vanderkam", false, false, false],
-  "rrdom": ["2.4.0", null, true, true, false],
+  "rrdom": ["2.4.1", null, true, true, false],
   "@hapi/accept": ["6.0.3", null, false, false, false],
   "path2d": ["0.3.5", "nilzona", true, true, false],
   "zxcvbn": ["4.4.2", "Dan Wheeler", false, false, false],
@@ -26466,7 +26466,7 @@
   "when": ["3.7.8", null, false, false, false],
   "faye": ["1.5.1", "James Coglan <jcoglan@gmail.com>", false, false, false],
   "@rolldown/binding-darwin-x64": ["1.5.1", null, true, true, false],
-  "@oclif/plugin-not-found": ["4.0.12", "Salesforce", true, true, false],
+  "@oclif/plugin-not-found": ["4.0.14", "Salesforce", true, true, false],
   "@types/react-beautiful-dnd": ["13.1.8", null, false, false, false],
   "cjson": [
     "0.5.0",
@@ -26518,7 +26518,7 @@
     false
   ],
   "@turf/boolean-point-on-line": ["7.5.1", "Turf Authors", true, true, false],
-  "music-metadata": ["13.6.1", "Borewit", true, true, true],
+  "music-metadata": ["13.6.2", "Borewit", true, true, true],
   "@codemirror/lang-json": [
     "6.0.2",
     "Marijn Haverbeke <marijn@haverbeke.berlin>",
@@ -26685,7 +26685,7 @@
   "laravel-vite-plugin": ["3.2.1", "Laravel", true, true, false],
   "@hapi/shot": ["6.0.3", null, false, false, false],
   "@peculiar/utils": ["4.1.1", "PeculiarVentures", true, true, false],
-  "@oven/bun-linux-x64-musl": ["1.4.5", null, false, true, false],
+  "@oven/bun-linux-x64-musl": ["1.5.0", null, false, true, false],
   "cz-conventional-changelog": [
     "6.1.3",
     "Jim Cummins <jimthedev@gmail.com>",
@@ -27074,7 +27074,7 @@
   "rslog": ["2.3.0", null, true, true, true],
   "mjml-parser-xml": ["5.4.1", null, false, false, false],
   "@types/react-native": ["0.73.0", null, false, false, false],
-  "@orval/core": ["8.53.0", null, false, false, false],
+  "@orval/core": ["8.54.0", null, false, false, false],
   "as-array": ["2.0.0", "Scott Corgan", false, false, false],
   "postcss-zindex": [
     "9.0.6",
@@ -27343,7 +27343,7 @@
   "@lexical/yjs": ["0.54.0", null, true, true, false],
   "@storybook/postinstall": ["7.6.17", null, false, false, false],
   "contentful-sdk-core": [
-    "10.0.0",
+    "10.0.1",
     "Contentful <opensource@contentful.com>",
     true,
     true,
@@ -27365,7 +27365,7 @@
   ],
   "credit-card-type": ["10.3.1", "", false, false, false],
   "@pm2/io": ["6.1.0", "PM2.io tech team <tech@pm2.io>", false, false, false],
-  "@rrweb/types": ["2.4.0", null, true, true, false],
+  "@rrweb/types": ["2.4.1", null, true, true, false],
   "canonicalize": ["5.1.0", null, true, true, true],
   "babel-plugin-transform-es2015-object-super": [
     "6.24.1",
@@ -27804,10 +27804,10 @@
     false
   ],
   "dotenv-defaults": [
-    "6.0.0",
+    "7.0.0",
     "Matt Steele <matt@omnionline.us>",
-    false,
-    false,
+    true,
+    true,
     false
   ],
   "@ethersproject/units": [
@@ -27960,7 +27960,7 @@
     false
   ],
   "micro-ftch": ["1.2.1", "Paul Miller", true, true, true],
-  "openclaw": ["2026.12.15", "OpenClaw Foundation", true, true, false],
+  "openclaw": ["2026.12.16", "OpenClaw Foundation", true, true, false],
   "resedit": ["3.1.1", "jet", true, true, true],
   "@types/source-map-support": ["0.5.10", null, false, false, false],
   "yaeti": ["1.0.3", "Iñaki Baz Castillo <ibc@aliax.net>", false, false, false],
@@ -28300,7 +28300,7 @@
   "grammy": ["1.48.0", "KnorpelSenf", true, true, false],
   "jwk-to-pem": ["3.0.0", "D2L Corporation", true, true, false],
   "@nuxt/telemetry": ["2.9.2", null, true, true, true],
-  "@github/copilot": ["1.0.128", "GitHub", false, true, false],
+  "@github/copilot": ["1.0.129", "GitHub", false, true, false],
   "@aws-sdk/middleware-sdk-rds": [
     "3.972.79",
     "AWS SDK for JavaScript Team",
@@ -29672,7 +29672,7 @@
   ],
   "ts-debounce": ["5.0.1", "Jakub Chodorowicz", false, false, false],
   "easy-stack": ["2.1.1", "Brandon Nozaki Miller", false, false, false],
-  "appium-chromedriver": ["11.2.11", "Appium Contributors", true, true, false],
+  "appium-chromedriver": ["11.2.12", "Appium Contributors", true, true, false],
   "@amplitude/rrweb-utils": ["2.1.2", null, true, true, false],
   "expo-camera": ["58.0.15", "650 Industries, Inc.", true, true, false],
   "promise-map-series": [
@@ -30381,7 +30381,7 @@
     false,
     false
   ],
-  "@rollup/wasm-node": ["5.0.4", "Rich Harris", true, true, false],
+  "@rollup/wasm-node": ["5.1.0", "Rich Harris", true, true, false],
   "rst-selector-parser": [
     "2.2.3",
     "Gajus Kuizinas <gajus@gajus.com>",
@@ -30415,7 +30415,7 @@
     false
   ],
   "@electron-forge/plugin-base": ["8.1.2", "Samuel Attard", true, true, false],
-  "@oclif/plugin-plugins": ["7.0.21", "Salesforce", true, true, false],
+  "@oclif/plugin-plugins": ["7.0.22", "Salesforce", true, true, false],
   "aws-lambda": [
     "1.0.7",
     "Adrian Praja <adrian@databank.io>",
@@ -31205,7 +31205,7 @@
   ],
   "eslint-json-compat-utils": ["0.2.3", "Yosuke Ota", true, true, false],
   "@ai-sdk/amazon-bedrock": ["5.0.168", null, true, true, false],
-  "eslint-plugin-jest-dom": ["5.12.3", "Ben Monro", true, true, false],
+  "eslint-plugin-jest-dom": ["5.12.4", "Ben Monro", true, true, false],
   "@oslojs/encoding": ["1.1.0", "pilcrowOnPaper", false, false, false],
   "tocbot": ["4.36.8", "Tim Scanlin", false, false, false],
   "@neoconfetti/react": ["1.0.0", "Puru Vijay", false, false, false],
@@ -31253,7 +31253,7 @@
   ],
   "route-recognizer": ["0.3.4", "Yehuda Katz", false, false, false],
   "@parcel/source-map": ["2.1.1", null, false, false, false],
-  "appium-adb": ["18.0.0", "Appium Contributors", true, true, false],
+  "appium-adb": ["18.0.1", "Appium Contributors", true, true, false],
   "@welldone-software/why-did-you-render": [
     "10.0.1",
     null,
@@ -31401,7 +31401,7 @@
   "@react-three/fiber": ["9.8.2", "Paul Henschel", false, false, false],
   "@ckeditor/ckeditor5-clipboard": ["49.3.1", "CKSource", false, true, false],
   "@ecies/ciphers": [
-    "0.2.7",
+    "0.2.8",
     "Weiliang Li <to.be.impressive@gmail.com>",
     true,
     true,
@@ -31966,7 +31966,7 @@
   "modern-screenshot": ["4.7.0", "wxm", true, true, false],
   "@turf/polygon-smooth": ["7.5.1", "Turf Authors", true, true, false],
   "@types/invariant": ["2.2.37", null, false, false, false],
-  "@vercel/hydrogen": ["38.0.0", null, false, true, false],
+  "@vercel/hydrogen": ["38.0.1", null, false, true, false],
   "opencode-linux-x64-baseline": ["1.19.6", null, false, true, false],
   "@types/nprogress": ["0.2.3", null, false, false, false],
   "@ckeditor/ckeditor5-enter": ["49.3.1", "CKSource", false, true, false],
@@ -32382,7 +32382,7 @@
   ],
   "@rjsf/validator-ajv8": ["6.11.1", "Heath Chiavettone", true, true, false],
   "graphql-query-complexity": ["2.0.0", "Ivo Meißner", false, false, false],
-  "@vercel/go": ["40.0.0", null, false, true, false],
+  "@vercel/go": ["40.0.1", null, false, true, false],
   "lodash.assignin": [
     "4.2.0",
     "John-David Dalton <john.david.dalton@gmail.com>",
@@ -32871,7 +32871,7 @@
   ],
   "@react-aria/checkbox": ["3.17.1", null, false, false, false],
   "@formatjs/cli": [
-    "6.24.0",
+    "6.24.2",
     "Linjie Ding <linjie@airtable.com>",
     true,
     true,
@@ -33265,7 +33265,7 @@
     false,
     false
   ],
-  "bun": ["1.4.5", null, false, true, false],
+  "bun": ["1.5.0", null, false, true, false],
   "react-immutable-proptypes": [
     "2.2.0",
     "James Burnett <HurricaneJamesEsq@gmail.com>",
@@ -33563,7 +33563,7 @@
     false
   ],
   "@formatjs/intl-pluralrules": [
-    "7.2.2",
+    "8.0.0",
     "Long Ho <holevietlong@gmail.com>",
     true,
     true,
@@ -35860,7 +35860,7 @@
   ],
   "bigint-buffer": ["1.1.5", null, false, false, false],
   "@formatjs/ts-transformer": [
-    "4.5.3",
+    "5.0.0",
     "Long Ho <holevietlong@gmail.com>",
     true,
     true,
@@ -36106,7 +36106,7 @@
     false,
     false
   ],
-  "svgpath": ["2.7.2", null, false, false, false],
+  "svgpath": ["2.7.3", null, true, true, true],
   "@material/data-table": ["14.0.0", null, false, false, false],
   "@javascript-obfuscator/escodegen": ["2.4.2", null, false, false, false],
   "@stryker-mutator/instrumenter": [
@@ -36536,7 +36536,7 @@
     false,
     false
   ],
-  "@ide/backoff": ["1.0.0", "James Ide", false, false, false],
+  "@ide/backoff": ["1.1.0", "James Ide", false, false, false],
   "@maplibre/geojson-vt": ["7.1.1", "Vladimir Agafonkin", true, true, false],
   "minio": ["8.0.7", "MinIO, Inc.", false, false, false],
   "deeks": ["3.2.2", "mrodrig", false, false, false],
@@ -36782,7 +36782,7 @@
     false,
     false
   ],
-  "@connectrpc/connect": ["2.4.1", null, true, true, false],
+  "@connectrpc/connect": ["2.4.2", null, true, true, false],
   "@tmcp/transport-http": ["0.9.3", null, true, true, false],
   "@reown/appkit-wallet": ["2.0.0", "Reown", true, false, false],
   "@tiptap/html": ["3.35.3", null, true, true, false],
@@ -37024,7 +37024,7 @@
     false,
     false
   ],
-  "@connectrpc/connect-web": ["2.4.1", null, true, true, false],
+  "@connectrpc/connect-web": ["2.4.2", null, true, true, false],
   "react-native-drawer-layout": ["4.2.14", null, false, false, false],
   "verdaccio-htpasswd": [
     "13.1.10",
@@ -37091,7 +37091,7 @@
   ],
   "@styled-system/position": ["5.1.2", "Brent Jackson", false, false, false],
   "appium-uiautomator2-server": [
-    "11.7.15",
+    "11.7.16",
     "Appium Contributors",
     true,
     true,
@@ -37375,7 +37375,7 @@
     false
   ],
   "tsafe": ["1.8.12", "u/garronej", false, false, false],
-  "imapflow": ["2.15.0", "Postal Systems OÜ", true, true, false],
+  "imapflow": ["2.15.1", "Postal Systems OÜ", true, true, false],
   "tiny-relative-date": [
     "2.0.2",
     "Joseph Wynn <joseph@wildlyinaccurate.com>",
@@ -37919,7 +37919,7 @@
     false,
     false
   ],
-  "@github/copilot-linux-x64": ["1.0.128", null, false, true, false],
+  "@github/copilot-linux-x64": ["1.0.129", null, false, true, false],
   "nomnom": [
     "1.8.1",
     "Heather Arthur <fayearthur@gmail.com>",
@@ -38156,10 +38156,10 @@
   ],
   "libnpmteam": ["9.0.0", "GitHub Inc.", false, false, false],
   "@atlaskit/pragmatic-drag-and-drop-hitbox": [
-    "3.0.0",
+    "3.0.1",
     "Atlassian Pty Ltd",
     false,
-    false,
+    true,
     false
   ],
   "termi-link": ["2.0.2", "Anton Veretennikov", false, false, false],
@@ -38390,7 +38390,7 @@
   "tunnel-rat": ["0.1.2", "Paul Henschel", false, false, false],
   "@t3-oss/env-nextjs": ["0.13.11", "Julius Marminge", true, true, false],
   "@types/serve-favicon": ["2.5.7", null, false, false, false],
-  "@assistant-ui/react": ["0.15.42", "AgentbaseAI Inc.", true, true, false],
+  "@assistant-ui/react": ["0.15.43", "AgentbaseAI Inc.", true, true, false],
   "eslint-config-standard-with-typescript": [
     "43.0.1",
     "Shahar Or <mightyiampresence@gmail.com>",
@@ -38565,7 +38565,7 @@
   ],
   "@material/rtl": ["14.0.0", null, false, false, false],
   "detective-less": ["1.0.2", null, false, false, false],
-  "appium-webdriveragent": ["17.4.0", "Appium Contributors", true, true, false],
+  "appium-webdriveragent": ["17.5.0", "Appium Contributors", true, true, false],
   "addressparser": ["1.0.1", "Andris Reinman", false, false, false],
   "@docusaurus/plugin-google-gtag": ["3.10.2", null, true, true, false],
   "awesome-phonenumber": [
@@ -38643,7 +38643,7 @@
   "mouse-wheel": ["1.2.0", "Mikola Lysenko", false, false, false],
   "@biomejs/cli-linux-arm64": ["2.6.11", null, true, true, false],
   "@types/babel-types": ["7.0.16", null, false, false, false],
-  "sass-embedded-linux-arm64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-linux-arm64": ["2.2.0", "Google Inc.", true, true, false],
   "@docusaurus/preset-classic": ["3.10.2", null, true, true, false],
   "@stdlib/assert-has-float64array-support": [
     "0.2.3",
@@ -39104,7 +39104,7 @@
     false
   ],
   "@ckeditor/ckeditor5-ckbox": ["49.3.1", "CKSource", false, true, false],
-  "io.appium.settings": ["9.2.25", "Appium Contributors", true, true, false],
+  "io.appium.settings": ["9.2.26", "Appium Contributors", true, true, false],
   "react-native-swipe-gestures": [
     "1.0.5",
     "Goran Lepur <goran.lepur1@gmail.com>",
@@ -39138,7 +39138,7 @@
   "@turf/geojson-rbush": ["7.5.1", "Turf Authors", true, true, false],
   "@napi-rs/nice-win32-x64-msvc": ["1.1.1", null, true, true, false],
   "appium-remote-debugger": [
-    "19.1.49",
+    "19.1.50",
     "Appium Contributors",
     true,
     true,
@@ -39354,7 +39354,7 @@
     false
   ],
   "@rspack/binding-darwin-arm64": ["2.3.7", null, true, true, false],
-  "short-uuid": ["6.0.3", "Samuel Rouse", false, false, false],
+  "short-uuid": ["7.0.1", "Samuel Rouse", false, false, false],
   "uuidv4": ["6.2.13", null, false, false, false],
   "@datadog/datadog-ci-plugin-coverage": ["6.0.0", null, true, true, false],
   "@aws-amplify/data-schema": ["1.26.3", null, false, false, false],
@@ -39385,7 +39385,7 @@
     false
   ],
   "@types/kdbush": ["4.1.0", null, false, false, false],
-  "d3-binarytree": ["1.0.2", "Vasco Asturiano", false, false, false],
+  "d3-binarytree": ["1.0.4", "Vasco Asturiano", false, false, false],
   "@lmdb/lmdb-win32-x64": ["3.5.12", "Kris Zyp", false, false, false],
   "@types/moment-timezone": ["0.5.30", "", false, false, false],
   "svelte-toolbelt": ["0.13.0", null, true, true, false],
@@ -39513,7 +39513,7 @@
     false,
     false
   ],
-  "vis-network": ["10.2.0", null, false, true, false],
+  "vis-network": ["10.3.0", null, false, true, false],
   "@astrojs/node": ["11.2.1", "withastro", true, true, false],
   "@fastify/otel": ["1.0.3", "Carlos Fuentes - @metcoder95", true, true, false],
   "@lingui/babel-plugin-extract-messages": [
@@ -39713,7 +39713,7 @@
     false
   ],
   "bits-ui": [
-    "2.24.2",
+    "2.24.3",
     "Hunter Johnston <https://github.com/huntabyte>",
     true,
     true,
@@ -40007,7 +40007,7 @@
     false
   ],
   "countries-and-timezones": [
-    "3.11.0",
+    "3.13.0",
     "Manuel de la Torre",
     false,
     false,
@@ -40288,8 +40288,8 @@
   ],
   "@oclif/help": ["1.0.15", "Salesforce", false, false, false],
   "@types/anymatch": ["3.0.4", null, false, false, false],
-  "sass-embedded-all-unknown": ["2.1.0", "Google Inc.", true, true, false],
-  "sass-embedded-unknown-all": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-all-unknown": ["2.2.0", "Google Inc.", true, true, false],
+  "sass-embedded-unknown-all": ["2.2.0", "Google Inc.", true, true, false],
   "@rc-component/rate": ["1.0.2", null, false, false, false],
   "@napi-rs/canvas-win32-x64-msvc": ["1.2.1", null, true, true, false],
   "@vanilla-extract/css-utils": ["0.1.6", "SEEK", false, false, false],
@@ -40435,7 +40435,7 @@
   "@testim/chrome-version": ["1.1.4", "Testim", false, false, false],
   "@rspack/binding-win32-x64-msvc": ["2.3.7", null, true, true, false],
   "@lmdb/lmdb-linux-arm64": ["3.5.12", "Kris Zyp", false, false, false],
-  "@formatjs/intl-numberformat": ["10.2.2", null, true, true, false],
+  "@formatjs/intl-numberformat": ["11.0.0", null, true, true, false],
   "@oxc-resolver/binding-wasm32-wasi": ["11.25.0", null, true, true, false],
   "vega-loader": ["5.1.4", "Vega", false, false, false],
   "@storybook/react-native": ["11.0.1", null, true, true, false],
@@ -40893,7 +40893,7 @@
     false,
     false
   ],
-  "@aws-cdk/service-spec-types": ["0.0.309", null, true, true, false],
+  "@aws-cdk/service-spec-types": ["0.0.310", null, true, true, false],
   "@rspack/binding-linux-arm64-musl": ["2.3.7", null, true, true, false],
   "@tailwindcss/container-queries": ["0.1.1", null, false, false, false],
   "@zkochan/retry": [
@@ -41171,7 +41171,7 @@
   ],
   "shapefile": ["0.6.6", "Mike Bostock", false, false, false],
   "smartwrap": ["4.0.1", "tecfu", false, false, false],
-  "sass-embedded-linux-musl-arm64": ["2.0.1", "Google Inc.", true, true, false],
+  "sass-embedded-linux-musl-arm64": ["2.2.0", "Google Inc.", true, true, false],
   "vega-voronoi": ["5.1.4", "Vega", false, false, false],
   "@oxc-parser/binding-linux-arm-gnueabihf": [
     "0.162.0",
@@ -41538,7 +41538,7 @@
     false
   ],
   "react-uid": ["2.4.0", "Marina Korzunova", false, false, false],
-  "@rrweb/utils": ["2.4.0", null, true, true, false],
+  "@rrweb/utils": ["2.4.1", null, true, true, false],
   "download-stats": ["0.3.4", "Brian Woodward", false, false, false],
   "@types/hogan.js": ["3.0.5", null, false, false, false],
   "@appium/strongbox": [
@@ -41900,7 +41900,7 @@
     false,
     false
   ],
-  "appium-android-driver": ["17.0.2", "Appium Contributors", true, true, false],
+  "appium-android-driver": ["17.0.4", "Appium Contributors", true, true, false],
   "@stdlib/assert-is-function": [
     "0.2.3",
     "The Stdlib Authors",
@@ -42143,7 +42143,7 @@
     false,
     false
   ],
-  "htmlfy": ["1.1.0", null, false, false, false],
+  "htmlfy": ["1.1.1", null, false, false, false],
   "office-addin-usage-data": ["3.0.1", "Office Dev", false, false, false],
   "@ag-grid-community/client-side-row-model": [
     "32.3.9",
@@ -42589,7 +42589,7 @@
   "@types/backbone": ["1.4.23", null, false, false, false],
   "outpipe": ["1.1.1", "substack", false, false, false],
   "eslint-plugin-formatjs": [
-    "8.6.0",
+    "8.6.1",
     "Long Ho <holevietlong@gmail.com>",
     true,
     true,
@@ -42633,7 +42633,7 @@
     false
   ],
   "@golevelup/ts-jest": [
-    "3.0.0",
+    "3.0.1",
     "Jesse Carter <jesse.r.carter@gmail.com>",
     false,
     false,
@@ -42791,7 +42791,7 @@
     true,
     false
   ],
-  "jsii-rosetta": ["7.1.0", "Amazon Web Services", true, true, false],
+  "jsii-rosetta": ["7.1.1", "Amazon Web Services", true, true, false],
   "@primeuix/utils": ["0.8.3", "PrimeTek Informatics", false, true, true],
   "reactstrap": ["9.2.3", null, false, false, false],
   "react-script-hook": ["1.7.2", null, false, false, false],
@@ -42948,7 +42948,7 @@
   "@vkontakte/video-upload-sdk": ["1.1.0", "vk.com", false, false, false],
   "cheminfo-types": ["1.16.0", "cheminfo developers", false, false, false],
   "ts-json-schema-generator": [
-    "2.10.0",
+    "3.0.0",
     "Alexander Evtushenko <aevtushenko@xiag.ch>",
     true,
     true,
@@ -43035,7 +43035,7 @@
     false,
     false
   ],
-  "sass-embedded-win32-x64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-win32-x64": ["2.2.0", "Google Inc.", true, true, false],
   "xml-utils": ["1.10.2", "Daniel J. Dufour", false, false, false],
   "gulp-concat": ["2.6.1", "Contra <yo@contra.io>", false, false, false],
   "sembear": ["0.7.0", null, false, false, false],
@@ -43364,7 +43364,7 @@
   "@types/shallowequal": ["1.1.5", null, false, false, false],
   "react-dnd-test-backend": ["16.0.1", null, false, false, false],
   "@percy/cli-config": ["1.33.2", null, false, false, false],
-  "sass-embedded-darwin-arm64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-darwin-arm64": ["2.2.0", "Google Inc.", true, true, false],
   "@lerna/bootstrap": ["6.6.2", "Daniel Stockman", false, false, false],
   "@percy/cli-upload": ["1.33.2", null, false, false, false],
   "observable-callback": [
@@ -43832,7 +43832,7 @@
     false,
     false
   ],
-  "@iconify/collections": ["1.0.778", null, false, false, false],
+  "@iconify/collections": ["1.0.780", null, false, false, false],
   "ktx-parse": [
     "2.0.0",
     "Don McCurdy <dm@donmccurdy.com>",
@@ -44116,7 +44116,7 @@
   ],
   "@types/gulp": ["4.0.18", null, false, false, false],
   "typeorm-naming-strategies": ["4.1.0", "Toni Villena", false, false, false],
-  "@s2-dev/streamstore": ["0.36.0", null, true, true, true],
+  "@s2-dev/streamstore": ["0.36.1", null, true, true, true],
   "es6-templates": ["0.2.3", "Square, Inc.", false, false, false],
   "octokit-pagination-methods": [
     "1.1.0",
@@ -44221,7 +44221,7 @@
   "@expo/mcp-tunnel": ["0.2.4", "650 Industries, Inc.", false, false, false],
   "seamless-immutable": ["7.1.4", "Richard Feldman", false, false, false],
   "cloudflare-video-element": ["1.3.6", "@muxinc", true, true, false],
-  "@oclif/plugin-version": ["3.0.14", "Salesforce", true, true, false],
+  "@oclif/plugin-version": ["3.0.15", "Salesforce", true, true, false],
   "@lerna/validation-error": ["6.4.1", "Daniel Stockman", false, false, false],
   "@tanstack/pacer": ["0.23.1", "Tanner Linsley", true, true, false],
   "node-request-interceptor": [
@@ -44411,7 +44411,7 @@
   "electrodb": ["3.9.3", "Tyler W. Walch", false, false, false],
   "victory-area": ["38.2.1", "Formidable", true, true, false],
   "expr-eval": ["2.0.2", "Matthew Crumley", false, false, false],
-  "sass-embedded-darwin-x64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-darwin-x64": ["2.2.0", "Google Inc.", true, true, false],
   "path-complete-extname": ["1.0.0", "Ruy Adorno", false, false, false],
   "victory-line": ["38.2.1", "Formidable", true, true, false],
   "xlsx-js-style": ["1.2.0", "gitbrent", false, false, false],
@@ -44459,7 +44459,7 @@
   ],
   "usb": ["3.3.1", null, true, true, false],
   "compromise": [
-    "14.21.0",
+    "14.22.0",
     "Spencer Kelly <spencermountain@gmail.com> (https://spencermountain.dev)",
     true,
     true,
@@ -44644,7 +44644,7 @@
     false,
     false
   ],
-  "ts-is-present": ["1.2.2", "Robert Massaioli", false, false, false],
+  "ts-is-present": ["1.2.3", "Robert Massaioli", true, true, false],
   "@braintree/wrap-promise": [
     "3.0.4",
     "Braintree <code@getbraintree.com>",
@@ -44865,7 +44865,7 @@
     false,
     false
   ],
-  "date-and-time": ["4.9.0", "KNOWLEDGECODE", false, false, false],
+  "date-and-time": ["4.9.1", "KNOWLEDGECODE", false, false, false],
   "not": ["0.1.0", "Raynos <raynos2@gmail.com>", false, false, false],
   "dash-video-element": ["0.3.3", "@muxinc", true, true, false],
   "@openfeature/web-sdk": ["1.10.0", "", true, true, false],
@@ -44898,7 +44898,7 @@
     true,
     false
   ],
-  "@huggingface/tasks": ["0.22.68", "Hugging Face", true, true, false],
+  "@huggingface/tasks": ["0.22.69", "Hugging Face", true, true, false],
   "@vanilla-extract/vite-plugin": ["5.2.6", "SEEK", true, true, false],
   "@tanstack/vue-query": ["5.108.9", "Damian Osipiuk", true, true, false],
   "grunt-contrib-watch": ["1.1.0", "Grunt Team", false, false, false],
@@ -45930,7 +45930,7 @@
     false,
     false
   ],
-  "@oclif/plugin-commands": ["5.0.16", "Salesforce", true, true, false],
+  "@oclif/plugin-commands": ["5.0.18", "Salesforce", true, true, false],
   "victory-selection-container": ["38.2.1", "Formidable", true, true, false],
   "elementtree": ["0.1.7", "Rackspace US, Inc.", false, false, false],
   "@chakra-ui/menu": [
@@ -46294,7 +46294,7 @@
     true,
     false
   ],
-  "@workflow/core": ["5.13.0", null, true, true, false],
+  "@workflow/core": ["5.13.1", null, true, true, false],
   "@react-hook/window-size": [
     "3.1.1",
     "Jared Lunde <jared.lunde@gmail.com>",
@@ -46328,7 +46328,7 @@
     false
   ],
   "@swc/plugin-styled-components": [
-    "18.0.6",
+    "18.0.7",
     "강동윤 <kdy1997.dev@gmail.com>",
     true,
     true,
@@ -46777,7 +46777,7 @@
     true
   ],
   "@types/jsonpath": ["0.2.4", null, false, false, false],
-  "openapi-schema-validator": ["13.0.1", "Joseph Spencer", false, false, false],
+  "openapi-schema-validator": ["13.1.1", "Joseph Spencer", false, false, false],
   "ical.js": ["2.2.1", "Philipp Kewisch", false, false, false],
   "@wdio/xvfb": ["9.32.0", "WebdriverIO Team", true, true, false],
   "@biomejs/cli-win32-arm64": ["2.6.11", null, true, true, false],
@@ -47044,7 +47044,7 @@
     false,
     false
   ],
-  "sass-embedded-linux-arm": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-linux-arm": ["2.2.0", "Google Inc.", true, true, false],
   "gulp-header": [
     "2.0.12",
     "Michael J. Ryan <tracker1@gmail.com>",
@@ -47361,7 +47361,7 @@
     false,
     false
   ],
-  "sass-embedded-win32-arm64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-win32-arm64": ["2.2.0", "Google Inc.", true, true, false],
   "@types/component-emitter": ["2.0.0", null, false, false, false],
   "@material/slider": ["14.0.0", null, false, false, false],
   "workflow": ["5.13.1", null, true, true, false],
@@ -47437,7 +47437,7 @@
     true,
     false
   ],
-  "@workflow/builders": ["5.3.1", null, true, true, false],
+  "@workflow/builders": ["5.3.2", null, true, true, false],
   "@turbo/darwin-64": ["2.11.17", null, true, true, false],
   "gl-util": ["3.1.3", "Dima Yv <dfcreative@gmail.com>", false, false, false],
   "mapcap": [
@@ -47593,7 +47593,7 @@
     false,
     false
   ],
-  "sass-embedded-android-arm": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-android-arm": ["2.2.0", "Google Inc.", true, true, false],
   "jest-fixed-jsdom": ["0.0.11", "", false, false, false],
   "@azure/service-bus": [
     "7.10.0",
@@ -47785,7 +47785,7 @@
     true,
     false
   ],
-  "sass-embedded-android-arm64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-android-arm64": ["2.2.0", "Google Inc.", true, true, false],
   "@compodoc/live-server": [
     "1.2.3",
     "Tapio Vierros + compodoc",
@@ -47821,13 +47821,13 @@
     false
   ],
   "read-excel-file": [
-    "9.3.29",
+    "9.3.30",
     "catamphetamine <purecatamphetamine@gmail.com>",
     false,
     false,
     false
   ],
-  "@salesforce/telemetry": ["8.0.3", "Salesforce", true, true, false],
+  "@salesforce/telemetry": ["8.0.4", "Salesforce", true, true, false],
   "@tiptap/extension-task-list": ["3.35.3", null, true, true, false],
   "@types/lodash.once": ["4.1.9", null, false, false, false],
   "@napi-rs/keyring": ["2.1.3", null, true, true, false],
@@ -47849,7 +47849,7 @@
   "apollo-env": ["0.10.2", "packages@apollographql.com", false, false, false],
   "to-snake-case": ["1.0.0", null, false, false, false],
   "@blueprintjs/icons": ["6.17.0", "Palantir Technologies", false, true, false],
-  "fumadocs-mdx": ["16.1.5", "Fuma Nama", true, true, false],
+  "fumadocs-mdx": ["16.1.6", "Fuma Nama", true, true, false],
   "stylelint-config-sass-guidelines": [
     "14.0.0",
     "Brett Jankord",
@@ -48403,7 +48403,7 @@
     false,
     false
   ],
-  "sass-embedded-android-riscv64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-android-riscv64": ["2.2.0", "Google Inc.", true, true, false],
   "is-class-hotfix": [
     "0.0.6",
     "Miguel Mota <hello@miguelmota.com>",
@@ -48418,7 +48418,7 @@
     false,
     false
   ],
-  "sass-embedded-linux-riscv64": ["2.0.1", "Google Inc.", true, true, false],
+  "sass-embedded-linux-riscv64": ["2.2.0", "Google Inc.", true, true, false],
   "@tsoa/cli": [
     "7.0.0-rc.0",
     "Luke Autry <lukeautry@gmail.com>",
@@ -48655,7 +48655,7 @@
   "@types/speakingurl": ["13.0.6", null, false, false, false],
   "react-moveable": ["0.56.0", "Daybrush", false, false, false],
   "parse-multipart-data": ["1.5.0", "Ignacio Mazzara", false, false, false],
-  "sass-embedded-linux-musl-arm": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-linux-musl-arm": ["2.2.0", "Google Inc.", true, true, false],
   "@stablelib/constant-time": [
     "2.0.1",
     "Dmitry Chestnykh",
@@ -48764,7 +48764,7 @@
     false,
     false
   ],
-  "sass-embedded-android-x64": ["2.1.0", "Google Inc.", true, true, false],
+  "sass-embedded-android-x64": ["2.2.0", "Google Inc.", true, true, false],
   "split-skip": [
     "0.0.5",
     "Diego ZoracKy <diego.zoracky@gmail.com>",
@@ -48796,7 +48796,7 @@
     false
   ],
   "@salesforce/agents": ["2.8.0", "Salesforce", true, true, false],
-  "@openrouter/sdk": ["1.5.261", "OpenRouter", true, true, false],
+  "@openrouter/sdk": ["1.5.262", "OpenRouter", true, true, false],
   "@pulumi/awsx": ["3.16.0", null, true, true, false],
   "is-self-closing": ["1.0.1", "Jon Schlinkert", false, false, false],
   "@nomicfoundation/edr-linux-x64-musl": ["0.27.2", null, true, true, false],
@@ -48818,7 +48818,7 @@
   "signum": ["1.0.0", "Mikola Lysenko", false, false, false],
   "bunyamin": ["1.6.3", null, false, false, false],
   "@formatjs/intl-datetimeformat": [
-    "8.2.4",
+    "9.0.0",
     "Long Ho <holevietlong@gmail.com>",
     true,
     true,
@@ -49333,7 +49333,7 @@
   "js-binary-schema-parser": ["2.0.3", "Matt Way", false, false, false],
   "markdown-it-deflist": ["4.0.0", null, false, false, false],
   "sass-embedded-linux-musl-riscv64": [
-    "2.1.0",
+    "2.2.0",
     "Google Inc.",
     true,
     true,
@@ -49882,7 +49882,7 @@
     false
   ],
   "babel-plugin-formatjs": [
-    "13.0.11",
+    "13.0.12",
     "Long Ho <holevietlong@gmail.com>",
     true,
     true,
@@ -51487,8 +51487,8 @@
   "sqs-producer": ["9.0.6", null, true, true, false],
   "lambda-runtimes": ["3.0.2", null, true, true, false],
   "spacetime": [
-    "7.19.0",
-    "Spencer Kelly <spencermountain@gmail.com>",
+    "7.20.0",
+    "Spencer Kelly <spencermountain@gmail.com> (https://spencermountain.dev)",
     true,
     true,
     false
@@ -51525,7 +51525,7 @@
   ],
   "expo-navigation-bar": ["58.0.4", "650 Industries, Inc.", true, true, false],
   "@scalar/helpers": [
-    "0.21.4",
+    "0.21.5",
     "Scalar (https://github.com/scalar)",
     true,
     true,
@@ -51888,7 +51888,7 @@
     false,
     false
   ],
-  "@tsdown/css": ["0.23.10", "Kevin Deng <sxzz@sxzz.moe>", true, true, true],
+  "@tsdown/css": ["0.23.11", "Kevin Deng <sxzz@sxzz.moe>", true, true, true],
   "tap-yaml": ["4.4.2", "Isaac Z. Schlueter <i@izs.me>", false, false, false],
   "gatsby-legacy-polyfills": [
     "3.16.0",
@@ -52090,7 +52090,7 @@
   ],
   "i18next-http-middleware": ["3.11.2", null, false, false, false],
   "@swc/plugin-emotion": [
-    "20.0.5",
+    "20.0.6",
     "강동윤 <kdy1997.dev@gmail.com>",
     true,
     true,
@@ -53071,7 +53071,7 @@
     true,
     false
   ],
-  "@aws-cdk/aws-service-spec": ["0.1.243", null, true, true, false],
+  "@aws-cdk/aws-service-spec": ["0.1.244", null, true, true, false],
   "@react-types/accordion": ["3.0.0-alpha.26", null, false, false, false],
   "mixwith": [
     "0.1.1",
@@ -53352,7 +53352,7 @@
     false
   ],
   "ultracite": [
-    "8.3.2",
+    "8.4.0",
     "Hayden Bleasel <hello@haydenbleasel.com>",
     true,
     true,
@@ -53446,7 +53446,7 @@
     true,
     false
   ],
-  "typia": ["15.6.0", "Jeongho Nam", true, true, false],
+  "typia": ["15.7.0", "Jeongho Nam", true, true, false],
   "lodash._arrayeach": [
     "3.0.0",
     "John-David Dalton <john.david.dalton@gmail.com>",
@@ -53551,7 +53551,7 @@
   "@ckeditor/ckeditor5-react": ["12.0.0", "CKSource", false, true, false],
   "vite-bundle-visualizer": ["1.2.1", "KusStar", false, false, false],
   "@jsonforms/core": ["3.9.0", null, true, true, false],
-  "@workflow/utils": ["5.2.1", null, true, true, false],
+  "@workflow/utils": ["5.2.2", null, true, true, false],
   "geo-tz": ["8.1.11", "Evan Siroky", false, false, false],
   "@apollo/query-graphs": [
     "2.14.5",
@@ -54346,7 +54346,7 @@
     true,
     false
   ],
-  "@statsig/statsig-node-core": ["0.25.0", "", true, false, false],
+  "@statsig/statsig-node-core": ["0.26.0", "", true, false, false],
   "@types/body-scroll-lock": ["3.1.2", null, false, false, false],
   "@apidevtools/swagger-cli": ["4.0.4", "James Messinger", false, false, false],
   "react-instantsearch": ["8.0.0", "Algolia, Inc.", true, true, false],
@@ -54440,7 +54440,7 @@
     false,
     false
   ],
-  "d3-octree": ["1.1.0", "Vasco Asturiano", false, false, false],
+  "d3-octree": ["1.1.2", "Vasco Asturiano", false, false, false],
   "@remote-ui/core": ["2.2.8", null, true, true, false],
   "string-range": [
     "1.2.2",
@@ -54835,7 +54835,7 @@
   "react-draft-wysiwyg": ["1.15.0", "Jyoti Puri", false, false, false],
   "@visx/drag": ["4.0.0", "@hshoff", true, true, false],
   "acorn-static-class-features": ["1.0.0", null, false, false, false],
-  "@css-inline/css-inline-linux-x64-gnu": ["0.27.0", null, true, true, false],
+  "@css-inline/css-inline-linux-x64-gnu": ["0.29.1", null, true, true, false],
   "ol-mapbox-style": ["13.11.0", null, false, false, false],
   "xpath.js": ["1.1.0", "Cameron McCormack", false, false, false],
   "@devexpress/utils": ["2.1.5", "Developer Express Inc.", false, true, false],
@@ -55832,7 +55832,7 @@
   "hawiah": ["1.1.1", "Shuruhatik", true, false, false],
   "lineclip": ["2.0.0", "Vladimir Agafonkin", false, false, false],
   "@statsig/statsig-node-core-linux-x64-gnu": [
-    "0.25.0",
+    "0.26.0",
     null,
     true,
     false,
@@ -56745,7 +56745,7 @@
     true,
     false
   ],
-  "@connectrpc/connect-node": ["2.4.1", null, true, true, false],
+  "@connectrpc/connect-node": ["2.4.2", null, true, true, false],
   "vue-meta": ["2.4.0", null, false, false, false],
   "@azure/arm-containerinstance": [
     "11.0.0",
@@ -56861,7 +56861,7 @@
   "@web/parse5-utils": ["3.0.1", "modern-web", true, true, false],
   "draggabilly": ["3.0.0", "David DeSandro", false, false, false],
   "rrweb-player": [
-    "2.4.0",
+    "2.4.1",
     "rrweb Core Team <maintainers@rrweb.com>",
     true,
     true,
@@ -57967,7 +57967,7 @@
     false,
     false
   ],
-  "cborg": ["7.0.0", "Rod <rod@vagg.org>", true, true, false],
+  "cborg": ["7.0.1", "Rod <rod@vagg.org>", true, true, false],
   "request-oauth": [
     "1.0.1",
     "Simeon Velichkov <simeonvelichkov@gmail.com>",
@@ -58756,7 +58756,7 @@
     false
   ],
   "ember-maybe-import-regenerator": ["1.0.0", "", false, false, false],
-  "@umijs/test": ["4.7.46", null, true, true, false],
+  "@umijs/test": ["4.7.47", null, true, true, false],
   "babel-plugin-react-transform": [
     "3.0.0",
     "Dan Abramov <dan.abramov@me.com>",
@@ -59004,11 +59004,11 @@
     false
   ],
   "rollup-plugin-license": [
-    "3.7.2",
+    "3.8.0",
     "Mickael Jeanroy <mickael.jeanroy@gmail.com>",
     true,
     true,
-    false
+    true
   ],
   "isparta-loader": [
     "2.0.0",
@@ -59660,7 +59660,7 @@
     false,
     false
   ],
-  "umi": ["4.7.46", null, true, true, false],
+  "umi": ["4.7.47", null, true, true, false],
   "@kadira/storybook": ["2.35.3", null, false, false, false],
   "@react-native-community/bob": [
     "0.17.1",
@@ -59698,7 +59698,7 @@
     false,
     false
   ],
-  "projen": ["0.105.39", "Amazon Web Services", true, true, false],
+  "projen": ["0.105.41", "Amazon Web Services", true, true, false],
   "babel-minify": ["0.5.2", "amasad", false, false, false],
   "rollup-plugin-size-snapshot": [
     "0.12.0",
@@ -61026,7 +61026,7 @@
     false
   ],
   "again-car-web3-enjoy": null,
-  "@umijs/lint": ["4.7.46", null, true, true, false],
+  "@umijs/lint": ["4.7.47", null, true, true, false],
   "bcrypt-nodejs": [
     "0.0.3",
     "Shane Girish <shaneGirish@gmail.com>",
@@ -61399,7 +61399,7 @@
     false
   ],
   "vxe-table": [
-    "4.24.16",
+    "4.24.17",
     "Xu Liangzhan <xu_liangzhan@163.com>",
     false,
     false,
@@ -62122,7 +62122,7 @@
   ],
   "attached-bear-water": ["98.94.68", "", false, false, false],
   "active-whole-follow3": null,
-  "@iconify/json": ["2.2.571", null, false, false, false],
+  "@iconify/json": ["2.2.572", null, false, false, false],
   "air-left-river": ["8.1.506", "", false, false, false],
   "grunt-text-replace": ["0.4.0", "Jonathan Holmes", false, false, false],
   "@stdlib/process-exec-path": [
