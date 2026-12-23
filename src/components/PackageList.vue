@@ -126,7 +126,16 @@ function packageUrl(name: string): string {
               :style="{ background: STATE_BY_KEY[row.state].color }"
               :title="STATE_BY_KEY[row.state].label"
             />
-            <a :href="packageUrl(row.name)" translate="no">{{ row.name }}</a>
+            <a
+              :href="packageUrl(row.name)"
+              :class="{ 'is-deprecated': row.deprecated }"
+              :title="row.deprecated ? 'Deprecated' : undefined"
+              translate="no"
+              >{{ row.name }}</a
+            >
+            <span v-if="row.deprecated" class="visually-hidden">
+              (deprecated)
+            </span>
             <span class="version">{{ row.version }}</span>
           </td>
           <td class="col-author">{{ row.author ?? '—' }}</td>

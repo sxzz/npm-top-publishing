@@ -18,6 +18,7 @@ export interface PackageRow {
   provenance: boolean
   oidc: boolean
   staged: boolean
+  deprecated: boolean
   state: PackageState
 }
 
@@ -105,7 +106,7 @@ export function stateOf(
 export const rows: (PackageRow | null)[] = Object.entries(results).map(
   ([name, result], index) => {
     if (!result) return null
-    const [version, author, provenance, oidc, staged] = result
+    const [version, author, provenance, oidc, staged, deprecated] = result
     return {
       rank: index + 1,
       name,
@@ -114,6 +115,8 @@ export const rows: (PackageRow | null)[] = Object.entries(results).map(
       provenance,
       oidc,
       staged,
+      // Missing from data crawled before this field was recorded.
+      deprecated: !!deprecated,
       state: stateOf(oidc, provenance, staged),
     }
   },

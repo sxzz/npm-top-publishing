@@ -5,6 +5,7 @@ export type Result =
       provenance: boolean,
       oidc: boolean,
       staged: boolean,
+      deprecated: boolean,
     ]
   | null
 
@@ -39,7 +40,9 @@ export function parseManifest(manifest: any): NonNullable<Result> {
   const oidc = !!manifest._npmUser?.trustedPublisher
   const provenance = !!manifest.dist?.attestations?.provenance
   const staged = !!manifest._npmUser?.approver
-  return [version, author, provenance, oidc, staged]
+  // npm keeps an empty message when a deprecation is lifted.
+  const deprecated = !!manifest.deprecated
+  return [version, author, provenance, oidc, staged, deprecated]
 }
 
 export interface Results {

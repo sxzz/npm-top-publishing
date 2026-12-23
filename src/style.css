@@ -498,9 +498,14 @@ main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
   gap: 12px 24px;
   margin-bottom: 12px;
+}
+
+/* Fixed basis and no growing, so the filters beside the search box do not move
+   when the count label gets longer. */
+.list-controls .search {
+  flex: 0 1 380px;
 }
 
 .search {
@@ -565,6 +570,7 @@ main {
 }
 
 .list-count {
+  margin-left: auto;
   color: var(--slate);
   font-size: 14px;
 }
@@ -632,6 +638,14 @@ main {
 
 .col-name a:hover {
   text-decoration: underline;
+}
+
+.col-name a.is-deprecated {
+  text-decoration: line-through;
+}
+
+.col-name a.is-deprecated:hover {
+  text-decoration: underline line-through;
 }
 
 .state-swatch {
@@ -745,6 +759,10 @@ main {
 
   .col-checks {
     width: auto;
+  }
+
+  .list-count {
+    margin-left: 0;
   }
 
   .package-list td.col-checks .check-marks {
